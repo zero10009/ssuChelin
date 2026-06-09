@@ -14,93 +14,97 @@ default_data = {
     "stores": [
         {
             "id": 1,
-            "name": "숭대국밥",
+            "name": "크라이치즈버거",
             "location": "고민사거리",
-            "distance": "정문에서 200m",
-            "distanceNum": 200,          # 필터링용 거리 데이터
-            "category": "한식",
-            "priceRange": 8000,          # 필터링용 가격 데이터
+            "distance": "중문에서 100m",
+            "distanceNum": 100,          # 필터링용 거리 데이터
+            "category": "패스트푸드",
+            "priceRange": 10000,          # 필터링용 가격 데이터
             "isTrending": True,
             "is_open": True,             # 필터링용 영업 상태
-            "businessHours": "09:00 - 22:00", 
-            "image": "🍲",
-            "description": "고민사거리 학생들의 영혼을 달래주는 진한 국밥집",
+            "businessHours": "11:00 - 20:30", 
+            "image": "🍔",
+            "description": "12년째 치즈버거 한 길만 걸어온 한국 로컬 버거",
             "menus": [
-                {"name": "수육국밥", "price": 8000},
-                {"name": "순대국밥", "price": 8000}
+                {"name": "크라이 치킨버거", "price": 7900},
+                {"name": "크라이 불치킨 버거", "price": 8900},
+                {"name": "크라이 치킨버거 세트", "price": 11900},
+                {"name": "크라이 불치킨버거 세트", "price": 12900},
+                {"name": "트리플치즈버거세트", "price": 13500},
+                {"name": "더블치즈버거세트", "price": 10900},
+                {"name": "치즈버거세트", "price": 8900}
             ],
             "reviews": [
-                {"id": 1, "author": "익명", "major": "경영학과", "rating": 5, "text": "양 진짜 많고 국물이 끝내줘요."},
-                {"id": 2, "author": "익명", "major": "컴퓨터공학과", "rating": 4, "text": "이모님이 친절하십니다."}
+                {"id": 1, "author": "익명", "major": "경영학부", "rating": 5, "text": "맛있는 집입니다"},
+                {"id": 2, "author": "익명", "major": "컴퓨터학부", "rating": 4, "text": "감자튀김이 맛있는 집"}
             ]
         },
         {
             "id": 2,
-            "name": "돈까스 파티",
-            "location": "숭실대 정문",
-            "distance": "정문에서 50m",
-            "distanceNum": 50,
-            "category": "일식",
-            "priceRange": 10000,
+            "name": "BURRITO ZIP",
+            "location": "고민사거리",
+            "distance": "중문에서 130m",
+            "distanceNum": 130,
+            "category": "멕시코 음식",
+            "priceRange": 4900,
             "isTrending": True,
             "is_open": True,
-            "businessHours": "11:00 - 20:00",
-            "image": "🍱",
-            "description": "공강 시간에 빠르게 먹고 가기 좋은 돈까스 전문점",
+            "businessHours": "13:00 - 20:00",
+            "image": "🌯",
+            "description": "공강 시간에 빠르게 먹고 가기 좋은 부리또",
             "menus": [
-                {"name": "등심 돈까스", "price": 9000},
-                {"name": "치즈 돈까스", "price": 11000}
+                {"name": "단품부리또", "price": 4400},
+                {"name": "음료세트", "price": 5400}
             ],
             "reviews": [
-                {"id": 3, "author": "익명", "major": "전자정보공학부", "rating": 4, "text": "소스가 조금 달지만 바삭해요."}
+                {"id": 3, "author": "익명", "major": "전자정보공학부", "rating": 5, "text": "매운맛 추천."}
             ]
         },
         {
             "id": 3,
-            "name": "뚝배기 스파게티",
+            "name": "찌개대학 부대과",
             "location": "고민사거리",
-            "distance": "정문에서 350m",
-            "distanceNum": 350,
-            "category": "양식",
-            "priceRange": 8500,
+            "distance": "중문에서 120m",
+            "distanceNum": 120,
+            "category": "부대찌개",
+            "priceRange": 7000,
             "isTrending": False,
             "is_open": False,            # 영업 종료 상태 (필터 테스트용)
-            "businessHours": "11:30 - 15:00",
-            "image": "🍝",
-            "description": "가성비 최고 대학가 맛집! 따뜻함이 오래가는 스파게티",
+            "businessHours": "11:00 - 22:00",
+            "image": "🍲",
+            "description": "맛있는 부대찌개",
             "menus": [
-                {"name": "오븐 치즈 토마토", "price": 7500},
-                {"name": "뚝배기 크림 스파게티", "price": 8500}
+                {"name": "홍부대찌개", "price": 7000},
+                {"name": "백부대찌개", "price": 7000}
             ],
             "reviews": [
-                {"id": 4, "author": "익명", "major": "글로벌미디어학부", "rating": 5, "text": "가성비 최고 대학가 맛집!"},
-                {"id": 5, "author": "익명", "major": "건축학부", "rating": 3, "text": "웨이팅이 좀 길어요."}
+                {"id": 4, "author": "익명", "major": "건축학부", "rating": 5, "text": "밥이 무제한 리필"},
+                {"id": 5, "author": "익명", "major": "글로벌미디어학부", "rating": 3, "text": "양이 많아서 좋아요"}
             ]
         },
         {
             "id": 4,
-            "name": "마라의 민족",
+            "name": "취향",
             "location": "고민사거리",
-            "distance": "정문에서 400m",
-            "distanceNum": 400,
+            "distance": "중문에서 150m",
+            "distanceNum": 150,
             "category": "중식",
-            "priceRange": 15000,
+            "priceRange": 10000,
             "isTrending": True,
             "is_open": True,
-            "businessHours": "11:00 - 23:00",
-            "image": "🔥",
-            "description": "원하는 재료를 듬뿍 넣고 즐기는 얼얼한 마라탕",
+            "businessHours": "11:30 - 21:00",
+            "image": "🍜",
+            "description": "탕수육이 맛있는 중식당",
             "menus": [
-                {"name": "마라탕 (100g)", "price": 1800},
-                {"name": "꿔바로우 (소)", "price": 9900}
+                {"name": "짜장면", "price": 6500},
+                {"name": "탕수육", "price": 10000},
+                {"name": "짬뽕", "price": 7500}
             ],
             "reviews": []
         }
     ],
     "partnerships": [
-        {"partner": "숭대국밥", "benefit": "숭실대 학생증 제시 시 음료수 1캔 무료", "matchId": 1},
-        {"partner": "돈까스 파티", "benefit": "현금 결제 시 메뉴당 500원 할인", "matchId": 2},
-        {"partner": "카페 블루", "benefit": "총 결제 금액의 10% 추가 할인 적용", "matchId": None}
+        {"partner": "크라이치즈버거", "benefit": "IT대학 재학생 인증시 할인", "matchId": 1},
     ]
 }
 
@@ -270,10 +274,10 @@ SEARCH_HTML = """
                     <label class="block text-xs font-semibold text-gray-500 mb-1">음식 종류</label>
                     <select name="category" class="w-full bg-gray-50 border border-gray-200 rounded p-2 focus:ring-2 focus:ring-orange-500 outline-none">
                         <option value="">전체보기</option>
-                        <option value="한식" {% if filters.category == '한식' %}selected{% endif %}>한식</option>
+                        <option value="패스트푸드" {% if filters.category == '패스트푸드' %}selected{% endif %}>패스트푸드</option>
                         <option value="중식" {% if filters.category == '중식' %}selected{% endif %}>중식</option>
-                        <option value="양식" {% if filters.category == '양식' %}selected{% endif %}>양식</option>
-                        <option value="일식" {% if filters.category == '일식' %}selected{% endif %}>일식</option>
+                        <option value="멕시코 음식" {% if filters.category == '멕시코 음식' %}selected{% endif %}>멕시코 음식</option>
+                        <option value="부대찌개" {% if filters.category == '부대찌개' %}selected{% endif %}>부대찌개</option>
                     </select>
                 </div>
                 <!-- 2. 거리 필터 -->
